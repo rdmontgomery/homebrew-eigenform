@@ -2,24 +2,24 @@
 class Eigenform < Formula
   desc "Control surface over Claude Code sessions"
   homepage "https://github.com/rdmontgomery/eigenform"
-  version "0.1.393"
+  version "0.1.395"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/rdmontgomery/eigenform/releases/download/v0.1.393/eigenform-aarch64-apple-darwin.tar.gz"
-      sha256 "41d61985fd6267d058722822e0101371d20bb1866c0b84bb6db84cb211dc703b"
+      url "https://github.com/rdmontgomery/eigenform/releases/download/v0.1.395/eigenform-aarch64-apple-darwin.tar.gz"
+      sha256 "ebb8d00aa25369737b2de2618afaba438dc3d85d2e8104c7e57dbc45ca8d6392"
     end
     on_intel do
-      url "https://github.com/rdmontgomery/eigenform/releases/download/v0.1.393/eigenform-x86_64-apple-darwin.tar.gz"
-      sha256 "a61e475015e2775716db618037c3c894aec565028d96cba2cad5942a0dcd4be0"
+      url "https://github.com/rdmontgomery/eigenform/releases/download/v0.1.395/eigenform-x86_64-apple-darwin.tar.gz"
+      sha256 "0b929b4392357bedf19806124353c86bf48ea8c2d4a36856f08c5e635bf64ff2"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/rdmontgomery/eigenform/releases/download/v0.1.393/eigenform-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3631714709d559cbed934354bab231c15a1b1f6e6f49c5331bb1780620066f67"
+      url "https://github.com/rdmontgomery/eigenform/releases/download/v0.1.395/eigenform-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "8c0cef0406b6d04382aaec9026c7e950a83b11046381f906a66ec2e23cb4c2a9"
     end
   end
 
