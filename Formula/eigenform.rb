@@ -2,26 +2,14 @@
 class Eigenform < Formula
   desc "Control surface over Claude Code sessions"
   homepage "https://github.com/rdmontgomery/eigenform"
-  version "0.1.398"
+  url "https://github.com/rdmontgomery/eigenform/releases/download/v0.1.402/eigenform-aarch64-apple-darwin.tar.gz"
+  version "0.1.402"
+  sha256 "79e47dd779d939be61f7ce988c7a7fdd7ff3a18e78ba85f643a15a35e5ce55ed"
   license any_of: ["MIT", "Apache-2.0"]
 
-  on_macos do
-    on_arm do
-      url "https://github.com/rdmontgomery/eigenform/releases/download/v0.1.398/eigenform-aarch64-apple-darwin.tar.gz"
-      sha256 "0677504a43d191885158ddbfc43f8add322bafe89471925fde6f1d9543753761"
-    end
-    on_intel do
-      url "https://github.com/rdmontgomery/eigenform/releases/download/v0.1.398/eigenform-x86_64-apple-darwin.tar.gz"
-      sha256 "8702e6c20a81e3cc1c09c2d495b1899cedf00db80811091e5debdad29dec16d2"
-    end
-  end
-
-  on_linux do
-    on_intel do
-      url "https://github.com/rdmontgomery/eigenform/releases/download/v0.1.398/eigenform-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "edc6a34f26361c598aaaafbe2d333bf832896c5a71a5c717a99f2ee1c697c9a8"
-    end
-  end
+  # Apple silicon only: the one build the release workflow makes.
+  depends_on arch: :arm64
+  depends_on :macos
 
   def install
     bin.install "eigenform"
