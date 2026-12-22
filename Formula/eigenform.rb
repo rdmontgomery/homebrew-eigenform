@@ -2,9 +2,9 @@
 class Eigenform < Formula
   desc "Control surface over Claude Code sessions"
   homepage "https://github.com/rdmontgomery/eigenform"
-  url "https://github.com/rdmontgomery/eigenform/releases/download/v0.1.441/eigenform-aarch64-apple-darwin.tar.gz"
-  version "0.1.441"
-  sha256 "bdf5ad5559786aab5e35208e02bd38a6b365ce2a15d7ebf75a8a13abb7a295e5"
+  url "https://github.com/rdmontgomery/eigenform/releases/download/v0.1.443/eigenform-aarch64-apple-darwin.tar.gz"
+  version "0.1.443"
+  sha256 "e9144b43438ceb984abcc42d1b88840a696b2825410cb08fd7c9396aedff480f"
   license any_of: ["MIT", "Apache-2.0"]
 
   # Apple silicon only: the one build the release workflow makes.
